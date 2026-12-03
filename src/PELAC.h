@@ -1,6 +1,7 @@
-// File: PELAC.h
-// About: Main header of PELAC calculator. Contains methods for computing.
-// Lead Programmers: Mario Aguilera Piceno
+/*
+File: PELAC.h
+About: Main header of PELAC calculator. Contains methods for computing.
+*/
 
 // Predefine
 class Vec3;
@@ -49,11 +50,3 @@ Vec3 operator*(Vec3 vec, float scalar) {
 Vec3 operator*(float scalar, Vec3 vec) {
   return vec *= scalar;
 }
-
-// Construct a General Vector
-class Vec {
-  public:
-    //int vecArr[] = toArray();
-    Vec(int vecA[]) { 
-    }
-};
