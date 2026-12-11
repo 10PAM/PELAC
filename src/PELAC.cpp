@@ -1,8 +1,5 @@
 /*
 Copyright 2026 - Piceno LLC.
-Lead Programmers {
-  Mario Aguilera Piceno
-}
 */
 #include <iostream>
 #include <PELAC.h>
@@ -16,6 +13,6 @@ int main() {
   std::cout << "Vec3: " << vector.x << ", " << vector.y << ", " << vector.z << std::endl;
 
   while (running) {
-    std::cout << "Welcome to PELAC, Enter An Option."
+      std::cout << "Welcome to PELAC, Enter An Option." << std::endl;
   }
 }
