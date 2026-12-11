@@ -6,3 +6,6 @@ PELAC is an advanced calculator that performs basic and advanced linear algebrai
 
 # Implementation
 Implemented in C++ to allow for performant calculations.
+
+# Copyright Notice
+Copyright © Piceno LLC

@@ -7,6 +7,10 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/$<CONFIGURATION>")
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/$<CONFIGURATION>")
 
 add_subdirectory("vendored/SDL" EXCLUDE_FROM_ALL)
-add_executable(PELAC "src/PELAC.cpp")
+add_executable(PELAC 
+"src/main.cpp"
+"src/include/PELAC.cpp"  
+"src/include/math/PMath.cpp" 
+"src/include/math/vector/vector3.cpp")
 target_link_libraries(PELAC PRIVATE SDL3::SDL3)
 target_include_directories(PELAC PRIVATE "src/include")

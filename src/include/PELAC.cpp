@@ -1,40 +1,7 @@
 /*
-Copyright 2026 - Piceno LLC.
-
-SDL FLAGS {
-// Subsystems
-SDL_INIT_AUDIO => Audio device management, playback, and recording
-SDL_INIT_VIDEO => Video subsystem for creating a window, interfacing with OpenGl,...
-and recording
-SDL_INIT_HAPTIC => Force feedback subsystem
-SDLK_INIT_GAMECONTROLLER => Subsystem for supporting controller input devices
-
-// Window Creation
-SDL_WIINDOW_FULLSCREEN => Use full-screen mode
-SDL_WINDOW_FULLSCREEN_DESKTOP => Use full-screen mode with current desktop resolution...
-and ignores width/height params to SDL_CreateWindow
-SDL_WINDOW_OPENGL => Support for OpenGL graphics library
-SDL_WINDOW_RESIZABLE => Allows user to resize window
-}
+Handles PELAC's core functionality.
 */
-
-#include <iostream>
 #include <PELAC.h>
-
-// PELAC's entry point
-int main(int argc, char* argv[]) {
-    PELAC pelac;
-    bool successfulInitialization = pelac.initialize();
-    if (successfulInitialization) {
-        pelac.run();
-    }
-    pelac.exit();
-
-    // PELAC Testing
-    Vec3 vector(1, 2, 3);
-    vector *= 9.0f;
-    std::cout << "Vec3: " << vector.x << ", " << vector.y << ", " << vector.z << std::endl;
-}
 
 // Handles PELAC's cunstructing
 PELAC::PELAC() {
