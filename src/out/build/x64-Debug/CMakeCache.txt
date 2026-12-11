@@ -93,7 +93,7 @@ CMAKE_INSTALL_PREFIX:PATH=E:/Proprietary/Piceno/Software/PELAC/src/out/install/x
 CMAKE_LINKER:FILEPATH=E:/Programs/VS_IDE/2022/VC/Tools/MSVC/14.38.33130/bin/Hostx64/x64/link.exe
 
 //No help, variable specified on the command line.
-CMAKE_MAKE_PROGRAM:UNINITIALIZED=e:\programs\vs_ide\2022\common7\ide\commonextensions\microsoft\cmake\Ninja\ninja.exe
+CMAKE_MAKE_PROGRAM:UNINITIALIZED=E:\PROGRAMS\VS_IDE\2022\COMMON7\IDE\COMMONEXTENSIONS\MICROSOFT\CMAKE\Ninja\ninja.exe
 
 //Flags used by the linker during the creation of modules during
 // all build types.
