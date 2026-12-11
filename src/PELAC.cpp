@@ -1,10 +1,7 @@
 /*
 Copyright 2026 - Piceno LLC.
 
-
-
 SDL FLAGS {
-
 // Subsystems
 SDL_INIT_AUDIO => Audio device management, playback, and recording
 SDL_INIT_VIDEO => Video subsystem for creating a window, interfacing with OpenGl,...
@@ -18,7 +15,6 @@ SDL_WINDOW_FULLSCREEN_DESKTOP => Use full-screen mode with current desktop resol
 and ignores width/height params to SDL_CreateWindow
 SDL_WINDOW_OPENGL => Support for OpenGL graphics library
 SDL_WINDOW_RESIZABLE => Allows user to resize window
-
 }
 */
 
