@@ -24,19 +24,20 @@ class PELAC {
 // Vector3D
 class Vec3 {
   public:
-    int x;
-    int y;
-    int z;
-    Vec3(int x, int y, int z) {
+    float x;
+    float y;
+    float z;
+    Vec3(float x, float y, float z) {
       this->x = x;
       this->y = y;
-      this->z = y;
+      this->z = z;
     };
     ~Vec3() {}
     Vec3& operator*=(float scalar) {
       this->x *= scalar;
       this->y *= scalar;
       this->z *= scalar;
+      return *this;
     }
     int dot() {}
 };
