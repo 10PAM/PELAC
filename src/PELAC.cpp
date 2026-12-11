@@ -90,14 +90,30 @@ void PELAC::run() {
     }
 }
 
+// Handles user input via SDL
 void PELAC::processInput() {
+    SDL_Event event;
 
+    while (SDL_PollEvent(&event)) {
+        switch (event.type) {
+        case SDL_EVENT_QUIT:
+            m_running = false;
+            break;
+        }
+    }
+
+    const bool* state = SDL_GetKeyboardState(NULL);
+    if (state[SDL_SCANCODE_ESCAPE]) {
+        m_running = false;
+    }
 }
 
+// Handles any updates
 void PELAC::update() {
 
 }
 
+// Handles log outputting
 void PELAC::generateOutput() {
 
 }

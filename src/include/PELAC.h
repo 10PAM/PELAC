@@ -75,3 +75,7 @@ Vec3 operator*(Vec3 vec, float scalar) {
 Vec3 operator*(float scalar, Vec3 vec) {
     return vec *= scalar;
 }
+
+enum CustomEvents {
+    processed = 0
+};
