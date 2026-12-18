@@ -18,6 +18,6 @@ int main(int argc, char* argv[]) {
 
     // PELAC Testing
     Vector3 vector(1, 2, 3);
-    vector *= 9.0f;
+    vector *= PMath::powerOf(9.0f, 2.0f);
     std::cout << "Vec3: " << vector.x << ", " << vector.y << ", " << vector.z << std::endl;
 }
